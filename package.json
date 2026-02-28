@@ -1,0 +1,56 @@
+{
+  "name": "utils",
+  "description": "utility tools for development",
+  "version": "1.0.0",
+  "author": "youwkey <youwkey@gmail.com>",
+  "bin": {
+    "utils": "./dist/index.js"
+  },
+  "bugs": "https://github.com/youwkey/utils/issues",
+  "dependencies": {
+    "ansi-escapes": "^7.3.0",
+    "axios": "^1.13.5",
+    "clipboardy": "^5.3.0",
+    "ink": "^6.8.0",
+    "ink-select-input": "^6.2.0",
+    "ink-spinner": "^5.0.0",
+    "ink-text-input": "^6.0.0",
+    "react": "^19.2.4"
+  },
+  "devDependencies": {
+    "@eslint-react/eslint-plugin": "^2.13.0",
+    "@eslint/js": "^9.39.3",
+    "@types/node": "^25.3.0",
+    "@types/react": "^19.2.14",
+    "eslint": "^9.39.3",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-simple-import-sort": "^12.1.1",
+    "eslint-plugin-sonarjs": "^4.0.0",
+    "eslint-plugin-unused-imports": "^4.4.1",
+    "prettier": "^3.8.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.56.1"
+  },
+  "files": [
+    "dist"
+  ],
+  "homepage": "https://github.com/youwkey/utils#readme",
+  "keywords": [
+    "cli",
+    "node",
+    "typescript"
+  ],
+  "license": "ISC",
+  "main": "dist/index.js",
+  "repository": "https://github.com/youwkey/utils",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.tsx",
+    "lint": "eslint src/ && prettier --check src/",
+    "lint:fix": "eslint src/ --fix && prettier --write src/",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module"
+}
